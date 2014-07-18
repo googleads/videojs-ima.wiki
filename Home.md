@@ -1,0 +1,1 @@
+Welcome to the IMA Plugin for Video.js wiki!
