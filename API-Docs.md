@@ -37,7 +37,7 @@ _defined in_: [src/videojs.ima.js#L634](https://github.com/googleads/videojs-ima
 ---
 
 ### addEventListener( event, callback )
-> Ads an EventListener to the AdsManager. For a list of available events,
+> Adds an EventListener to the AdsManager. For a list of available events,
 > see
 > https://developers.google.com/interactive-media-ads/docs/sdks/html5/v3/apis#ima.AdEvent.Type
 
